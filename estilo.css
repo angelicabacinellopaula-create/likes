@@ -1,0 +1,21 @@
+
+
+
+
+}
+    .area-likes{
+        margim: 25px 0;
+        display: flex ;
+        justify-content: center;
+        gap: 10px;
+    }
+} 
+.like{
+    padding: 8px;
+    font-size: 35px;
+    background-color: #eeeeee;
+    border 2px solid  #cccccc;
+    border-radius: 10px;
+    
+}
+    }
